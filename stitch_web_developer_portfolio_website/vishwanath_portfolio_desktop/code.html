@@ -1,0 +1,778 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V4 Techno Hub — One Stop Solution for All Business Websites</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'warning': '#9A5B13',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#1D1B19',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#32302E',
+        'light-on-primary-container': '#F5F3F0',
+        'light-secondary': '#7E562E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDCBF',
+        'light-on-secondary-container': '#492905',
+        'light-tertiary': '#494644',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-on-surface-variant': '#4B4640',
+        'light-outline': '#7D766F',
+        'light-outline-variant': '#CEC5BD',
+        'light-inverse-surface': '#1D1B19',
+        'light-inverse-on-surface': '#F2F0ED',
+        'dark-primary': '#CBC5C2',
+        'dark-on-primary': '#1D1B19',
+        'dark-primary-container': '#32302E',
+        'dark-on-primary-container': '#F5F3F0',
+        'dark-secondary': '#F1BC8C',
+        'dark-on-secondary': '#492905',
+        'dark-secondary-container': '#66411B',
+        'dark-on-secondary-container': '#FFDCBF',
+        'dark-tertiary': '#C9C5C6',
+        'dark-on-tertiary': '#313031',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-on-surface-variant': '#CEC5BD',
+        'dark-outline': '#978F88',
+        'dark-outline-variant': '#4B4640',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#1D1B19',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Multi-Cell Full-Width Hairline Top Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto grid grid-cols-12 items-stretch">
+        <a href="#top" class="col-span-4 px-gutter-lg py-3 border-r border-light-outline-variant flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-light-on-surface leading-tight" data-design-text-token="headline-md">V4 Techno Hub</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">One Stop Solution for All Business Websites</span>
+          </div>
+          <span class="inline-flex items-center gap-1.5 font-label text-label-sm uppercase text-success shrink-0" data-design-text-token="label-sm">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            Available
+          </span>
+        </a>
+
+        <a href="#projects" class="col-span-2 px-gutter-md py-4 border-r border-light-outline-variant flex items-center justify-center font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Projects</span>
+        </a>
+
+        <a href="#services" class="col-span-2 px-gutter-md py-4 border-r border-light-outline-variant flex items-center justify-center font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Services</span>
+        </a>
+
+        <a href="tel:9738973631" class="col-span-2 px-gutter-md py-4 border-r border-light-outline-variant flex items-center justify-center gap-gutter-xs font-label text-label-lg text-light-on-surface tabular-nums hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg">9738973631</span>
+        </a>
+
+        <a href="#quote" class="col-span-2 px-gutter-md py-4 bg-light-primary text-light-on-primary flex items-center justify-center gap-gutter-xs font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Request Quote</span>
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero: Split Editorial Stage + Ruled Featured Index -->
+      <section class="border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto grid grid-cols-12 items-stretch">
+
+          <!-- Left Stage: Headline, CTAs & Fanned Device Showcase -->
+          <div class="col-span-7 p-gutter-xl border-r border-light-outline-variant flex flex-col justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">
+                E-Commerce &amp; Custom Web Development
+              </span>
+              <h1 class="font-display text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                Shopping websites built to turn visitors into orders.
+              </h1>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                I design and build fast online stores, business websites, and custom booking portals. Ready for UPI, WhatsApp ordering, and mobile shoppers from day one.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <!-- COMPONENT: button-primary -->
+                <a href="#quote" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                  <span data-design-text-token="label-lg">Request a Quote</span>
+                </a>
+
+                <!-- COMPONENT: button-with-icon -->
+                <a href="tel:9738973631" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg tabular-nums transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  <span data-design-text-token="label-lg">Call 9738973631</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#projects" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-lg">Browse Projects</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Inset Panel with Overlapping Device Previews -->
+            <div class="relative mt-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg">
+              <div class="grid grid-cols-12 gap-gutter-lg items-center">
+                <div class="col-span-7 relative">
+                  <div class="border border-light-outline-variant bg-light-surface-container-lowest rounded-sm overflow-hidden shadow-sm">
+                    <img id="hero-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDs1-j99RqOSH7qlrFGqdJikO0QzdAc7Xn470eUtVKYASDmrYlDaK59iifm0WkNF1K9GtNy1KV3tjblT4raZ8h872_xFcd6ZCWhhMbyMIhtyiJ4E3bd3wqstrdkVU-hWtsEltNDzDGMHevi75h4Y7cgaXUhSSEIqw_exIHVbFQLZ2Lvw7TUBLa4JYSGnpfxZKbBha8i5gX4e1scq3kAUSzgsUgttHNuSCq2PPFdwnmwQyB5KohD8vfFmnlsyn4" alt="Kaveri Silk House e-commerce storefront preview" class="w-full h-56 object-cover">
+                  </div>
+                </div>
+                <div class="col-span-5 flex flex-col gap-gutter-sm">
+                  <div class="border border-light-outline-variant bg-light-surface-container-lowest rounded-sm overflow-hidden shadow-sm -mt-10">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBnXge6oQrUCnUjbmkhxFQ0_75jBtatjxnmaULD4VR6SmWjsINUbs7ethStx10EW9o0u-NjPCh5gN5k4kZv5nxYQGI6G8YTikzKW3Kjz23oSyyvohdtwrJrdZPzrmsqdHgl8MQkB8nyxylV2J8FAhEQUavAF30P2oc1SPQogBloZFhYarQAnvHcaj7LIYWRqf-_5355V3-qCTGLJLHgJGLLoOGLx39wjSzCw0_y4zLNJFjNx4Yr2PDY0NB9piy" alt="Mobile shopping experience on smartphone" class="w-full h-44 object-cover">
+                  </div>
+                  <div class="flex items-center justify-between pt-gutter-xs">
+                    <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">24+ Sites Shipped</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Desktop &amp; Mobile</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Stage: Hairline-Ruled Featured Work Index -->
+          <div class="col-span-5 flex flex-col justify-between bg-light-surface-container-lowest">
+            <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Selected Client Work</span>
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">01 — 04</span>
+            </div>
+
+            <div class="divide-y divide-light-outline-variant flex-1 flex flex-col">
+              <button type="button" onclick="openProjectModal(&#39;kaveri&#39;)" class="flex-1 text-left px-gutter-lg py-gutter-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change flex items-start justify-between gap-gutter-md group">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">01</span>
+                    <h2 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors" data-design-text-token="title-lg">Kaveri Silk House</h2>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Apparel shopping store with UPI checkout, size filters, and WhatsApp order tracking.
+                  </p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant group-hover:text-light-primary shrink-0" aria-hidden="true">arrow_outward</span>
+              </button>
+
+              <button type="button" onclick="openProjectModal(&#39;freshbasket&#39;)" class="flex-1 text-left px-gutter-lg py-gutter-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change flex items-start justify-between gap-gutter-md group">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">02</span>
+                    <h2 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors" data-design-text-token="title-lg">FreshBasket Grocery</h2>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Daily grocery delivery storefront with quick-add cart and morning slot booking.
+                  </p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant group-hover:text-light-primary shrink-0" aria-hidden="true">arrow_outward</span>
+              </button>
+
+              <button type="button" onclick="openProjectModal(&#39;aurelia&#39;)" class="flex-1 text-left px-gutter-lg py-gutter-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change flex items-start justify-between gap-gutter-md group">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">03</span>
+                    <h2 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors" data-design-text-token="title-lg">Aurelia Fine Gold</h2>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Boutique jewelry catalog with high-zoom gallery, weight specs, and insured checkout.
+                  </p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant group-hover:text-light-primary shrink-0" aria-hidden="true">arrow_outward</span>
+              </button>
+
+              <button type="button" onclick="openProjectModal(&#39;prana&#39;)" class="flex-1 text-left px-gutter-lg py-gutter-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change flex items-start justify-between gap-gutter-md group">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">04</span>
+                    <h2 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors" data-design-text-token="title-lg">Prana Dental Studio</h2>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Service business website with doctor profiles, treatment pricing, and instant appointment booking.
+                  </p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant group-hover:text-light-primary shrink-0" aria-hidden="true">arrow_outward</span>
+              </button>
+            </div>
+
+            <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Need a live demo link?</span>
+              <a href="tel:9738973631" class="font-label text-label-lg text-light-secondary hover:text-light-primary tabular-nums" data-design-text-token="label-lg">Call 9738973631</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Gallery Section -->
+      <section id="projects" class="border-b border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Portfolio Showcase</span>
+              <h2 class="font-display text-display-md text-light-on-surface" data-design-text-token="display-md">Websites Built for Real Businesses</h2>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+              <div role="tablist" aria-label="Filter websites by category" class="inline-flex border border-light-outline-variant rounded-sm bg-light-surface-container-lowest">
+                <button role="tab" aria-selected="true" data-filter="all" onclick="filterProjects(&#39;all&#39;, this)" class="px-gutter-lg py-2.5 bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">All Work (4)</span>
+                </button>
+                <button role="tab" aria-selected="false" data-filter="shopping" onclick="filterProjects(&#39;shopping&#39;, this)" class="px-gutter-lg py-2.5 border-l border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Shopping Sites (3)</span>
+                </button>
+                <button role="tab" aria-selected="false" data-filter="business" onclick="filterProjects(&#39;business&#39;, this)" class="px-gutter-lg py-2.5 border-l border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Business &amp; Booking (1)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2x2 Project Grid -->
+          <div id="projects-grid" class="grid grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Project 1 -->
+            <article data-category="shopping" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-video border-b border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDs1-j99RqOSH7qlrFGqdJikO0QzdAc7Xn470eUtVKYASDmrYlDaK59iifm0WkNF1K9GtNy1KV3tjblT4raZ8h872_xFcd6ZCWhhMbyMIhtyiJ4E3bd3wqstrdkVU-hWtsEltNDzDGMHevi75h4Y7cgaXUhSSEIqw_exIHVbFQLZ2Lvw7TUBLa4JYSGnpfxZKbBha8i5gX4e1scq3kAUSzgsUgttHNuSCq2PPFdwnmwQyB5KohD8vfFmnlsyn4" alt="Kaveri Silk House storefront on laptop" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kaveri Silk House</h3>
+                    <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Shopping Website</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Multi-category apparel store with color swatches, Razorpay &amp; UPI checkout, and automated WhatsApp order confirmations.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">+42% mobile orders</span>
+                <button type="button" onclick="openProjectModal(&#39;kaveri&#39;)" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+                  <span data-design-text-token="label-lg">Inspect Case Study</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article data-category="shopping" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-video border-b border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBnXge6oQrUCnUjbmkhxFQ0_75jBtatjxnmaULD4VR6SmWjsINUbs7ethStx10EW9o0u-NjPCh5gN5k4kZv5nxYQGI6G8YTikzKW3Kjz23oSyyvohdtwrJrdZPzrmsqdHgl8MQkB8nyxylV2J8FAhEQUavAF30P2oc1SPQogBloZFhYarQAnvHcaj7LIYWRqf-_5355V3-qCTGLJLHgJGLLoOGLx39wjSzCw0_y4zLNJFjNx4Yr2PDY0NB9piy" alt="FreshBasket mobile grocery store" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">FreshBasket Grocery</h3>
+                    <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Shopping Website</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Hyperlocal grocery &amp; pantry storefront built for repeat weekly orders, instant search, and delivery slot selection.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">1.8s mobile load</span>
+                <button type="button" onclick="openProjectModal(&#39;freshbasket&#39;)" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+                  <span data-design-text-token="label-lg">Inspect Case Study</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article data-category="shopping" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-video border-b border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFQtMRJcntyrUPPQNaulJmdXgiKYPG_bpj4nYs9vRoijnWeoCB9aWY38tLtqtyqfwwrjkbm13_xVLOGmJWPnQnttO6l_OK8uEI2hxpCeHoYodDQcO5uNmmVtaBd_y9i-sk67knxdjVbFLyXCtkjXwogIB2DIsrDuQth0zJOf78nQjrvjoE-PG60NwaRckOe1JhoJYfgIAS94gehLkeulHUwbYE0RjfCspZJIWn5696Or3X6YXz3r8FT-BJyOuW" alt="Aurelia Fine Gold boutique jewelry website" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Aurelia Fine Gold</h3>
+                    <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Shopping Website</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Luxury jewelry e-commerce store with live gold-rate pricing, high-resolution zoom, and custom engraving notes at checkout.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">3.4x inquiry rate</span>
+                <button type="button" onclick="openProjectModal(&#39;aurelia&#39;)" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+                  <span data-design-text-token="label-lg">Inspect Case Study</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article data-category="business" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-video border-b border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPLr0jwcpItd0OF7YExAMN9FOTWbKg_reBljwPZBmpqmVoohr-u3Kng-pGwkt1Om_iQdTWV9KgLMJ2TxUt42K2Qg_VYpK_AGEFHjAC11J7iU9Ubs1J2og2eIt2YgVNYiYrd9tRpaTF6JWIkdIEIORHohr958L-f8nmm1ngXqwjE_lephxBZ3XrPpCk91J7QPpOsxhYpiSTnFszYS2FkNjQI5zx6FPVu45dCY6xBZovF5q_WYzUVIbNAZCVrVWGlos" alt="Prana Dental Studio reception and booking site" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Prana Dental Studio</h3>
+                    <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Business &amp; Booking</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Service business website with transparent treatment guides, doctor credentials, and one-tap WhatsApp appointment booking.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">65+ monthly bookings</span>
+                <button type="button" onclick="openProjectModal(&#39;prana&#39;)" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+                  <span data-design-text-token="label-lg">Inspect Case Study</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services & Packages Section -->
+      <section id="services" class="border-b border-light-outline-variant py-section bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs max-w-prose">
+              <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Services &amp; Packages</span>
+              <h2 class="font-display text-display-md text-light-on-surface" data-design-text-token="display-md">Clear Scope, Fast Turnaround</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Every website includes mobile-first layout, clean speed optimization, and direct handover training.
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Custom quotes available for larger catalogs</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Package 1: Normal Website -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                  <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">4-Day Launch · Static</span>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Normal Website</h3>
+                  <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">₹6,500</p>
+                </header>
+                <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Up to 5 custom static pages</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Mobile-responsive layout</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">WhatsApp &amp; Google Maps integration</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Contact form &amp; basic SEO</span></li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="selectPackage(&#39;Normal Website (₹6,500)&#39;)" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Select Normal Package</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Package 2: Dynamic Website -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                  <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">8-Day Launch · Admin CMS</span>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dynamic Website</h3>
+                  <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">₹14,000</p>
+                </header>
+                <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Admin panel to edit content anytime</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Database, blog &amp; service listings</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Booking or inquiry management</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Speed &amp; Google Search setup</span></li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="selectPackage(&#39;Dynamic Website (₹14,000)&#39;)" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Select Dynamic Package</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Package 3: Shopping Website (Featured) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border-2 border-light-primary rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                  <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Most Popular · 12-Day Launch</span>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Shopping Website</h3>
+                  <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">₹22,000</p>
+                </header>
+                <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Product catalog, categories &amp; search</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Cart, UPI, cards &amp; COD checkout</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">Admin dashboard to add/edit products</span></li>
+                  <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span data-design-text-token="body-md">WhatsApp order alerts &amp; invoice</span></li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" onclick="selectPackage(&#39;Shopping Website (₹22,000)&#39;)" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Select Shopping Package</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote & Direct Contact Section -->
+      <section id="quote" class="py-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="grid grid-cols-12 border border-light-outline-variant bg-light-surface-container-lowest rounded-sm overflow-hidden">
+
+            <!-- Left Contact Panel -->
+            <div class="col-span-5 p-gutter-xl border-r border-light-outline-variant bg-light-surface-container-low flex flex-col justify-between gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Direct Contact</span>
+                <h2 class="font-display text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                  Let’s build your website.
+                </h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Call or message V4 Techno Hub directly to discuss your shopping website or business site requirements. You get a clear timeline and price on the first call.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md pt-gutter-lg border-t border-light-outline-variant">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Phone &amp; WhatsApp</span>
+                  <span class="font-mono text-mono-sm text-success" data-design-text-token="mono-sm">Replies in &lt; 2 hrs</span>
+                </div>
+                <a href="tel:9738973631" class="font-headline text-headline-lg text-light-on-surface tabular-nums hover:text-light-secondary transition-colors" data-design-text-token="headline-lg">
+                  +91 97389 73631
+                </a>
+                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0" aria-hidden="true">location_on</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Bangalore - 560073</span>
+                </div>
+                <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+                  <a href="tel:9738973631" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                    <span data-design-text-token="label-lg">Call Now</span>
+                  </a>
+                  <a href="https://wa.me/919738973631" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:border-light-primary transition-colors">
+                    <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg">WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Quote Form -->
+            <div class="col-span-7 p-gutter-xl">
+              <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="flex flex-col gap-gutter-lg">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <!-- COMPONENT: input-field-text -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Your name</span>
+                    <input id="quote-name" type="text" required placeholder="e.g. Karthik Rao" class="w-full px-gutter-md py-3 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </label>
+
+                  <!-- COMPONENT: input-field-icon -->
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Phone or WhatsApp</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">call</span>
+                      <input id="quote-phone" type="tel" required placeholder="98765 43210" inputmode="numeric" class="w-full pl-10 pr-gutter-md py-3 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    </div>
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Website type / package</span>
+                  <select id="quote-package" class="w-full px-gutter-md py-3 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="Shopping Website (₹22,000)">Shopping Website (₹22,000)</option>
+                    <option value="Dynamic Website (₹14,000)">Dynamic Website (₹14,000)</option>
+                    <option value="Normal Website (₹6,500)">Normal Website (₹6,500)</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">What are you selling or offering?</span>
+                  <textarea id="quote-notes" rows="3" placeholder="Tell me about your products, number of items, or any reference website you like..." class="w-full px-gutter-md py-3 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+                </label>
+
+                <div class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">No obligation · Free 15-min consultation</span>
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg">Send Quote Request</span>
+                  </button>
+                </div>
+
+                <div id="quote-success" hidden class="p-gutter-md border border-success bg-light-surface-container-low rounded-sm flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">check_circle</span>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Request received! V4 Techno Hub will call or WhatsApp you shortly from 9738973631.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-headline-md text-light-on-surface leading-tight" data-design-text-token="headline-md">V4 Techno Hub</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">One Stop Solution for All Business Websites · Bangalore - 560073</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg font-label text-label-lg text-light-on-surface-variant tabular-nums">
+          <a href="tel:9738973631" class="hover:text-light-on-surface" data-design-text-token="label-lg">Call: 9738973631</a>
+          <a href="#projects" class="hover:text-light-on-surface" data-design-text-token="label-lg">Projects</a>
+          <a href="#services" class="hover:text-light-on-surface" data-design-text-token="label-lg">Packages</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Case Study Modal -->
+  <div id="project-modal" hidden class="fixed inset-0 z-50 bg-light-primary/60 flex items-center justify-center p-gutter-lg">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm max-w-2xl w-full overflow-hidden shadow-xl">
+      <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+        <span id="modal-category" class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Shopping Website</span>
+        <button type="button" onclick="closeProjectModal()" aria-label="Close case study" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg">close</span>
+        </button>
+      </div>
+      <img id="modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDs1-j99RqOSH7qlrFGqdJikO0QzdAc7Xn470eUtVKYASDmrYlDaK59iifm0WkNF1K9GtNy1KV3tjblT4raZ8h872_xFcd6ZCWhhMbyMIhtyiJ4E3bd3wqstrdkVU-hWtsEltNDzDGMHevi75h4Y7cgaXUhSSEIqw_exIHVbFQLZ2Lvw7TUBLa4JYSGnpfxZKbBha8i5gX4e1scq3kAUSzgsUgttHNuSCq2PPFdwnmwQyB5KohD8vfFmnlsyn4" alt="Project preview" class="w-full h-64 object-cover border-b border-light-outline-variant">
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h3 id="modal-title" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Kaveri Silk House</h3>
+          <span id="modal-metric" class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">+42% mobile orders</span>
+        </div>
+        <p id="modal-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+        <div id="modal-features" class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs"></div>
+        <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-end gap-gutter-sm">
+          <button type="button" onclick="closeProjectModal()" class="px-gutter-lg py-2.5 rounded-full border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-lg">Close</span>
+          </button>
+          <button type="button" onclick="requestSimilarFromModal()" class="px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg">Request Similar Site</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="6b5c833e3e6d6211===../../images/project_silk_store.jpg|||7f60dc70929df064===../../images/project_grocery_app.jpg|||a6d4c274e0014486===../../images/project_jewelry_shop.jpg|||a3b1ebf62e4463ba===../../images/project_clinic_booking.jpg">
+    const PROJECTS = {
+      kaveri: {
+        title: 'Kaveri Silk House',
+        category: 'Shopping Website',
+        metric: '+42% mobile orders',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDs1-j99RqOSH7qlrFGqdJikO0QzdAc7Xn470eUtVKYASDmrYlDaK59iifm0WkNF1K9GtNy1KV3tjblT4raZ8h872_xFcd6ZCWhhMbyMIhtyiJ4E3bd3wqstrdkVU-hWtsEltNDzDGMHevi75h4Y7cgaXUhSSEIqw_exIHVbFQLZ2Lvw7TUBLa4JYSGnpfxZKbBha8i5gX4e1scq3kAUSzgsUgttHNuSCq2PPFdwnmwQyB5KohD8vfFmnlsyn4',
+        desc: 'A full-featured online saree and apparel store built for fast mobile browsing, instant UPI/Razorpay checkout, and automated WhatsApp order updates.',
+        features: ['Category & color filtering', 'UPI, Card & COD checkout', 'WhatsApp order alerts', 'Admin inventory panel'],
+        pkg: 'Shopping Website (₹22,000)'
+      },
+      freshbasket: {
+        title: 'FreshBasket Grocery',
+        category: 'Shopping Website',
+        metric: '1.8s mobile load',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDBnXge6oQrUCnUjbmkhxFQ0_75jBtatjxnmaULD4VR6SmWjsINUbs7ethStx10EW9o0u-NjPCh5gN5k4kZv5nxYQGI6G8YTikzKW3Kjz23oSyyvohdtwrJrdZPzrmsqdHgl8MQkB8nyxylV2J8FAhEQUavAF30P2oc1SPQogBloZFhYarQAnvHcaj7LIYWRqf-_5355V3-qCTGLJLHgJGLLoOGLx39wjSzCw0_y4zLNJFjNx4Yr2PDY0NB9piy',
+        desc: 'Hyperlocal grocery storefront designed for quick repeat orders, live stock tags, and morning/evening delivery slot selection.',
+        features: ['Quick-add cart bar', 'Delivery slot picker', 'Instant product search', 'Repeat order history'],
+        pkg: 'Shopping Website (₹22,000)'
+      },
+      aurelia: {
+        title: 'Aurelia Fine Gold',
+        category: 'Shopping Website',
+        metric: '3.4x inquiry rate',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDFQtMRJcntyrUPPQNaulJmdXgiKYPG_bpj4nYs9vRoijnWeoCB9aWY38tLtqtyqfwwrjkbm13_xVLOGmJWPnQnttO6l_OK8uEI2hxpCeHoYodDQcO5uNmmVtaBd_y9i-sk67knxdjVbFLyXCtkjXwogIB2DIsrDuQth0zJOf78nQjrvjoE-PG60NwaRckOe1JhoJYfgIAS94gehLkeulHUwbYE0RjfCspZJIWn5696Or3X6YXz3r8FT-BJyOuW',
+        desc: 'Editorial jewelry storefront featuring high-zoom product galleries, weight & purity specs, and insured checkout.',
+        features: ['High-zoom product gallery', 'Custom engraving notes', 'Insured shipping rules', 'Direct WhatsApp stylist'],
+        pkg: 'Shopping Website (₹22,000)'
+      },
+      prana: {
+        title: 'Prana Dental Studio',
+        category: 'Business & Booking',
+        metric: '65+ monthly bookings',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCPLr0jwcpItd0OF7YExAMN9FOTWbKg_reBljwPZBmpqmVoohr-u3Kng-pGwkt1Om_iQdTWV9KgLMJ2TxUt42K2Qg_VYpK_AGEFHjAC11J7iU9Ubs1J2og2eIt2YgVNYiYrd9tRpaTF6JWIkdIEIORHohr958L-f8nmm1ngXqwjE_lephxBZ3XrPpCk91J7QPpOsxhYpiSTnFszYS2FkNjQI5zx6FPVu45dCY6xBZovF5q_WYzUVIbNAZCVrVWGlos',
+        desc: 'Modern clinic website with transparent treatment pricing, doctor profiles, and one-tap appointment scheduling.',
+        features: ['Online slot booking', 'Treatment price guide', 'Google Maps directions', 'Doctor credentials'],
+        pkg: 'Dynamic Website (₹14,000)'
+      }
+    };
+
+    let activeProjectKey = 'kaveri';
+
+    function filterProjects(category, btn) {
+      const tabs = btn.parentElement.querySelectorAll('[role="tab"]');
+      tabs.forEach(t => {
+        t.setAttribute('aria-selected', 'false');
+        t.classList.remove('bg-light-primary', 'text-light-on-primary');
+        t.classList.add('text-light-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+      btn.classList.remove('text-light-on-surface-variant');
+
+      document.querySelectorAll('#projects-grid article').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.removeAttribute('hidden');
+        } else {
+          card.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    function openProjectModal(key) {
+      activeProjectKey = key;
+      const p = PROJECTS[key];
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-category').textContent = p.category;
+      document.getElementById('modal-metric').textContent = p.metric;
+      document.getElementById('modal-img').src = p.img;
+      document.getElementById('modal-desc').textContent = p.desc;
+      const featEl = document.getElementById('modal-features');
+      featEl.innerHTML = p.features.map(f =>
+        `<div class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface"><span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check</span><span>${f}</span></div>`
+      ).join('');
+      document.getElementById('project-modal').removeAttribute('hidden');
+    }
+
+    function closeProjectModal() {
+      document.getElementById('project-modal').setAttribute('hidden', '');
+    }
+
+    function requestSimilarFromModal() {
+      const p = PROJECTS[activeProjectKey];
+      closeProjectModal();
+      selectPackage(p.pkg);
+    }
+
+    function selectPackage(pkgName) {
+      const sel = document.getElementById('quote-package');
+      sel.value = pkgName;
+      document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('quote-name').focus();
+    }
+
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('quote-name').value.trim();
+      const phone = document.getElementById('quote-phone').value.trim();
+      const pkg = document.getElementById('quote-package').value;
+      const notes = document.getElementById('quote-notes').value.trim();
+      const msg = `Hi V4 Techno Hub, I want a quote for a ${pkg}.\nName: ${name}\nPhone: ${phone}${notes ? '\nDetails: ' + notes : ''}`;
+      window.open('https://wa.me/919738973631?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+      document.getElementById('quote-success').removeAttribute('hidden');
+    }
+  </script>
+
+
+</body></html>
